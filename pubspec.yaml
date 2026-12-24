@@ -1,0 +1,44 @@
+name: aquarius
+description: "Aquarius – Praćenje kvaliteta vazduha"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.14.0
+  cupertino_ui: ^1.1.8
+  flutter_riverpod: ^3.0.0
+  dio: ^5.7.0
+  home_widget: ^0.11.0
+  flutter_secure_storage: ^10.0.0
+  shared_preferences: ^2.5.0
+  workmanager: ^0.10.0
+  intl: ^0.20.3
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/aquarius_logo.png
+    - assets/branding/aquarius_logo_transparent.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/branding/aquarius_logo.png"
+  adaptive_icon_background: "#FAF7F2"
+  adaptive_icon_foreground: "assets/branding/aquarius_adaptive_fg.png"
+  adaptive_icon_monochrome: "assets/branding/aquarius_adaptive_mono.png"
+  min_sdk_android: 23

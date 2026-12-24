@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aquarius</string>
+    <string name="widget_standard_label">Aquarius 4×2 (Standardni)</string>
+    <string name="widget_compact_label">Aquarius 2×2 (Kompaktni)</string>
+    <string name="widget_standard_description">Prikazuje trenutni AQI, skalu kvaliteta vazduha, PM2.5 i PM10.</string>
+    <string name="widget_compact_description">Kompaktan prikaz AQI indeksa, statusa i skale kvaliteta vazduha.</string>
+</resources>
